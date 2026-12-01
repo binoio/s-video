@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>S-Video - Sleepy Video Player for iPad</title>
     <meta name="description" content="A focused iPad RSS and Atom video feed player built for winding down, with a fade-out sleep timer, nightstand screen dimming, and private iCloud Sync.">
+    <meta name="apple-itunes-app" content="app-id=6839416190">
     <link rel="icon" type="image/png" href="icon.png">
     <style>
         :root {
@@ -66,6 +67,8 @@
             .cta { color: #ffffff; }
         }
         .cta:hover { transform: scale(1.04); opacity: 0.92; }
+        .cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        .cta.secondary { background-color: transparent; color: var(--accent-light); border: 2px solid var(--accent); padding: 10px 30px; }
         .version-info { display: block; font-size: 0.9rem; color: var(--secondary); }
 
         .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 50px 0; }
@@ -124,6 +127,7 @@
                 S-Video
             </a>
             <div class="nav-links">
+                <a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190" class="nav-link">App Store</a>
                 <a href="privacy/" class="nav-link">Privacy</a>
                 <a href="https://github.com/binoio/s-video" class="nav-link">GitHub</a>
             </div>
@@ -134,7 +138,10 @@
             <h1>S-Video</h1>
             <p class="subtitle">A calm, iPad-only RSS and Atom video feed player built for winding down and falling asleep.</p>
             <div class="cta-container">
-                <a href="https://github.com/binoio/s-video" class="cta">View on GitHub</a>
+                <div class="cta-buttons">
+                    <a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190" class="cta">Download on the App Store</a>
+                    <a href="https://github.com/binoio/s-video" class="cta secondary">View on GitHub</a>
+                </div>
                 <span class="version-info">Requires iPadOS 17.0 or later • Free &amp; Open Source (MIT)</span>
             </div>
         </header>
@@ -211,7 +218,7 @@
 
         <section class="support" id="support">
             <h2>Support</h2>
-            <p>Have a question, bug report, or feature idea for S-Video? Open an issue on GitHub or review our privacy policy.</p>
+            <p>Have a question, bug report, or feature idea for S-Video? Open an issue on GitHub, leave a review on the <a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190">App Store</a>, or review our privacy policy.</p>
             <p>
                 <a href="https://github.com/binoio/s-video/issues">Report an Issue on GitHub</a>
                 &nbsp;•&nbsp;
@@ -222,7 +229,7 @@
         <footer>
             <p>&copy; 2026 Michael Bino</p>
             <p>Part of the <a href="https://bino.io/">Bino.io</a> Family of Apps</p>
-            <p><a href="https://github.com/binoio/s-video">GitHub</a> &nbsp;•&nbsp; <a href="privacy/">Privacy Policy</a></p>
+            <p><a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190">App Store</a> &nbsp;•&nbsp; <a href="https://github.com/binoio/s-video">GitHub</a> &nbsp;•&nbsp; <a href="privacy/">Privacy Policy</a></p>
         </footer>
     </div>
 </body>
