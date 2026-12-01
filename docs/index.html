@@ -58,17 +58,8 @@
         .subtitle { font-size: 1.35rem; color: var(--secondary); max-width: 660px; margin: 0 auto 36px; }
 
         .cta-container { display: flex; flex-direction: column; align-items: center; gap: 14px; }
-        .cta {
-            display: inline-block; background-color: var(--accent); color: #0c1021; padding: 12px 32px;
-            border-radius: 25px; font-weight: 700; text-decoration: none;
-            transition: transform 0.2s, opacity 0.2s;
-        }
-        @media (prefers-color-scheme: light) {
-            .cta { color: #ffffff; }
-        }
-        .cta:hover { transform: scale(1.04); opacity: 0.92; }
-        .cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-        .cta.secondary { background-color: transparent; color: var(--accent-light); border: 2px solid var(--accent); padding: 10px 30px; }
+        .app-store-badge { display: inline-block; line-height: 0; }
+        .app-store-badge img { height: 54px; width: auto; display: block; }
         .version-info { display: block; font-size: 0.9rem; color: var(--secondary); }
 
         .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 50px 0; }
@@ -138,10 +129,9 @@
             <h1>S-Video</h1>
             <p class="subtitle">A calm, iPad-only RSS and Atom video feed player built for winding down and falling asleep.</p>
             <div class="cta-container">
-                <div class="cta-buttons">
-                    <a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190" class="cta">Download on the App Store</a>
-                    <a href="https://github.com/binoio/s-video" class="cta secondary">View on GitHub</a>
-                </div>
+                <a href="https://apps.apple.com/app/s-video-sleepy-video-player/id6839416190" class="app-store-badge">
+                    <img src="app-store-badge.svg" alt="Download on the App Store" width="162" height="54">
+                </a>
                 <span class="version-info">Requires iPadOS 17.0 or later • Free &amp; Open Source (MIT)</span>
             </div>
         </header>
